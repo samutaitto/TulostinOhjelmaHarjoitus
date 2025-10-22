@@ -9,7 +9,7 @@
         double Luku2 = 3; 
         System.out.println("Luku1-muuttujan arvo on " + Luku1); 
         System.out.println("Luku2-muuttujan arvo on " + Luku2);
-        double tulo = 20; 
+        double tulo = Luku1 * Luku2; 
         System.out.println(Luku1 + " * " + Luku2 + " = " + tulo);
 
         
