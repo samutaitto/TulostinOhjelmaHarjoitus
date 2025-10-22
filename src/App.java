@@ -3,7 +3,7 @@
          
         System.out.println("Hei olen Samu");
         System.out.print("Ohjelman tekijä: ");
-        String tekijä = "Samu";
+        String tekijä = "Santtu";
         System.out.println(tekijä);
         double Luku1 = 10;
         double Luku2 = 2; 
